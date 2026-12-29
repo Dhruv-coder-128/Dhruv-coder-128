@@ -1,0 +1,25 @@
+{
+  "featured": ["f1-2026-grid", "simba-astra", "MyVault", "deskos", "cyber-puzzle-ai", "attendence-management-system", "Simba_Intel", "gujarat-stay-finder"],
+  "cards": {
+    "f1-2026-grid": {"title": "F1 2026 Grid", "text": "Drivers, teams, the full calendar and a countdown to the next race."},
+    "simba-astra": {"title": "Simba Astra", "text": "An AI workspace whose language model can run inside the browser."},
+    "Simba_Intel": {"title": "Simba Intel", "text": "A chat assistant with swappable AI models, file reading and images."},
+    "MyVault": {"title": "MyVault", "text": "Search my Telegram Saved Messages from the web or an Android app."},
+    "deskos": {"title": "DeskOS", "text": "An Android control panel for my PC, paired with a Python agent on it."},
+    "cyber-puzzle-ai": {"title": "Cyber Puzzle", "text": "A sliding puzzle you play by pinching the air in front of a webcam."},
+    "attendence-management-system": {"title": "SMS", "text": "Student management for coaching classes on web, Android and desktop."},
+    "gujarat-stay-finder": {"title": "Stay Finder", "text": "Havelis, safari lodges and desert tents, from Gir to the Rann."},
+    "automation-AI": {"title": "Video Studio", "text": "Give it a topic and it makes the whole narrated video by itself."},
+    "sports-pool": {"title": "Sports Pool", "text": "Live brackets for a sports day, on every phone in the crowd."},
+    "fitly": {"title": "Fitly", "text": "Workout and fitness tracking with an AI coach."},
+    "vimal_agency": {"title": "Vimal Agency", "text": "A Java and JSP online store backed by PostgreSQL."},
+    "cars_24X7": {"title": "Cars 24x7", "text": "Car rental and booking in Java, JSP and MySQL."},
+    "Python-Browser": {"title": "Python Browser", "text": "A small desktop web browser built with PyQt5."},
+    "flowers": {"title": "Flowers", "text": "Draw flowers in the browser."},
+    "sms-releases": {"title": "SMS Releases"},
+    "Shah-Dhruv-Resume": {"title": "Portfolio", "text": "My portfolio site, linked at the top of this page."},
+    "syncboard": {"title": "SyncBoard"},
+    "neetcode-submissions": {"title": "NeetCode"},
+    "aurasync-ai": {"title": "AuraSync AI", "text": "Social chemistry and personality insights."}
+  }
+}

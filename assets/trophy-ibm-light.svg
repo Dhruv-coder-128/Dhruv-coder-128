@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="118" viewBox="0 0 270 118" role="img" aria-label="2 of 2 IBM SkillBuild passes: AI and web basics" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">
+<style>@media (prefers-reduced-motion:no-preference){.shine{animation:s 3s infinite}}@keyframes s{0%,60%,100%{opacity:.25}78%{opacity:1}}</style>
+<rect x=".5" y=".5" width="269" height="117" rx="10" fill="#ffffff" stroke="#dcd7cb"/>
+<g transform="translate(56 24)"><path d="M-20 0H20C20 26 12 38 4 41V52H14V60H-14V52H-4V41C-12 38 -20 26 -20 0Z" fill="#ffc233"/>
+<path d="M-20 6H-30C-30 20 -24 27 -15 28M20 6H30C30 20 24 27 15 28" fill="none" stroke="#ffc233" stroke-width="4.5"/>
+<path class="shine" d="M-11 5C-11 20 -8 30 -4 34" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="-22" y="60" width="44" height="10" rx="2" fill="#1b1b20"/></g>
+<text x="112" y="54" font-size="29" font-weight="900" font-style="italic" fill="#1b1b20">2 of 2</text><text x="112" y="76" font-size="13.5" fill="#5b5964">IBM SkillBuild passes:</text><text x="112" y="93" font-size="13.5" fill="#5b5964">AI and web basics</text>
+</svg>
