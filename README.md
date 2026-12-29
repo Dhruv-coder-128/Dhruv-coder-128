@@ -1,165 +1,43 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sky-night.svg"><img src="./assets/sky-dawn.svg" width="100%" alt="Dhruv Shah, full-stack developer in Junagadh, Gujarat. Star trails circle the pole star above mount Girnar."></picture>
 
-<!-- HERO TELEMETRY BANNER -->
-<img src="./assets/hero-cyber.svg" alt="Dhruv Shah - Full-Stack Engineer and F1 Telemetry Banner" width="100%" />
+**Dhruv** (ધ્રુવ) is the Gujarati name for the pole star, the one that stays still while the whole sky turns around it. So this is my sky, over Girnar, the mountain that stands over my city.
 
-<!-- SUBTLE TYPING TERMINAL STATUS -->
-<a href="https://github.com/Dhruv-coder-128">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1100&color=38BDF8&background=0D111700&center=true&vCenter=true&height=34&width=760&lines=%3E+building+full-stack+platforms%2C+browser+ai+agents+%26+f1+telemetry+uis;%3E+react+19+%C2%B7+next.js+16+%C2%B7+typescript+%C2%B7+python+%C2%B7+java+%C2%B7+supabase;%3E+rank+%231+bca+%40+noble+university+%E2%80%94+open+to+engineering+roles" alt="Terminal Status" />
-</a>
+Every arc up there is one of my public repos. Its colour is the main language, and the longer the arc, the longer I kept pushing to that repo.
 
-<!-- UNIFIED ACTION & PROFILE PILLS -->
-<p>
-  <a href="https://github.com/Dhruv-coder-128/Shah-Dhruv-Resume">
-    <img src="https://img.shields.io/badge/Portfolio-Resume_Site-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=161B22" alt="Resume Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/shah-dhruv-38337736a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-1F2937?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn" />
-  </a>
-  <a href="mailto:dushah2007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dushah2007%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=E11D48&labelColor=161B22" alt="Email Dhruv" />
-  </a>
-  <a href="https://github.com/Dhruv-coder-128?tab=followers">
-    <img src="https://img.shields.io/github/followers/Dhruv-coder-128?label=Followers&style=for-the-badge&color=1F2937&labelColor=161B22" alt="GitHub Followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Dhruv-coder-128&color=1F2937&style=for-the-badge&label=Views" alt="Profile Views" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/legend-night.svg"><img src="./assets/legend-dawn.svg" width="480" alt="Colour key: repositories by language"></picture>
+
+I'm studying for a BCA at Noble University (2024–2027) and building full-stack apps, AI tools and the odd Formula 1 site along the way. I'm open to full-stack internships.
+
+**[Portfolio](https://shah-dhruv-resume.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/shah-dhruv-38337736a/)** · **[dushah2007@gmail.com](mailto:dushah2007@gmail.com)**
+
+## Constellations
+
+Nine projects, each with its own constellation. Click one to open its code.
+
+<p align="center">
+<a href="https://github.com/Dhruv-coder-128/f1-2026-grid"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/f1-night.svg"><img src="./assets/f1-dawn.svg" width="270" alt="F1 2026 Grid: drivers, teams, the full calendar and a countdown to the next race. React, TypeScript, Supabase."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/simba-astra"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/astra-night.svg"><img src="./assets/astra-dawn.svg" width="270" alt="Simba Astra: an AI workspace whose language model can run inside the browser. React, WebLLM, PDF.js."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/Simba_Intel"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intel-night.svg"><img src="./assets/intel-dawn.svg" width="270" alt="Simba Intel: a chat assistant with swappable AI models, file reading and images. Python, Django, Groq."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/MyVault"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/vault-night.svg"><img src="./assets/vault-dawn.svg" width="270" alt="MyVault: search my Telegram Saved Messages from the web or an Android app. Next.js, Supabase, Telegram API."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/deskos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/deskos-night.svg"><img src="./assets/deskos-dawn.svg" width="270" alt="DeskOS: an Android control panel for my PC, paired with a Python agent on it. Kotlin, Python, JavaScript."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/cyber-puzzle-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/puzzle-night.svg"><img src="./assets/puzzle-dawn.svg" width="270" alt="Cyber Puzzle: a sliding puzzle you play by pinching the air in front of a webcam. JavaScript, MediaPipe, Canvas."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/attendence-management-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sms-night.svg"><img src="./assets/sms-dawn.svg" width="270" alt="SMS: student management for coaching classes on web, Android and desktop. React, Supabase, Tauri, Capacitor."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/gujarat-stay-finder"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stay-night.svg"><img src="./assets/stay-dawn.svg" width="270" alt="Gujarat Stay Finder: havelis, safari lodges and desert tents, from Gir to the Rann. Next.js, TypeScript, Tailwind."></picture></a>
+<a href="https://github.com/Dhruv-coder-128/automation-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/studio-night.svg"><img src="./assets/studio-dawn.svg" width="270" alt="Video Studio: give it a topic and it makes the whole narrated video by itself. Python, three.js, FFmpeg."></picture></a>
 </p>
 
-</div>
+F1 2026 Grid is [live here](https://f1-2026-grid-mcs1.vercel.app/). Fainter stars, still worth a look: [fitly](https://fitly-gray.vercel.app), a fitness tracker with an AI coach; [cars_24X7](https://github.com/Dhruv-coder-128/cars_24X7), car rental in Java and MySQL; and [Python-Browser](https://github.com/Dhruv-coder-128/Python-Browser), a small desktop web browser.
 
-<img src="./assets/track-divider.svg" alt="Divider" width="100%" />
+## What I build with
 
-### `>_ interactive_terminal`
-<sub>Click any command below to inspect driver profile, featured builds, stack, or credentials.</sub>
+- **Interfaces:** React, Next.js, TypeScript, Tailwind CSS, Framer Motion
+- **Servers and data:** Node.js, Python, Django, FastAPI, Java, Supabase, PostgreSQL, MySQL
+- **AI:** WebLLM, MediaPipe, Groq and Mistral models
+- **Beyond the browser:** Tauri, Capacitor, Kotlin, Cloudflare Workers
 
-<br/>
+## So far
 
-<details open>
-<summary><code>dhruv@telemetry:~$ cat whoami.json</code></summary>
+- Ranked 1st of 450+ students at Noble University in semester 1 (8.50 GPA). My CGPA is now 8.27.
+- IBM SkillBuild certificates in AI Fundamentals and Basics of Web Development, 2025.
 
-```json
-{
-  "name": "Dhruv Shah",
-  "handle": "@Dhruv-coder-128",
-  "location": "Junagadh, Gujarat, India",
-  "education": "BCA @ Noble University (2024–2027) | Rank #1 in Sem 1 (8.50) | CGPA: 8.27/10",
-  "focus": "Full-Stack Engineering · Local AI Agents · Motorsport Telemetry UIs",
-  "principles": "Clean interfaces, predictable TypeScript architecture, and low-latency backends.",
-  "open_to": ["Full-Stack Internships", "Frontend / Backend Engineering", "AI Web Products"]
-}
-```
-
-</details>
-
-<details open>
-<summary><code>dhruv@telemetry:~$ ls -la ./featured-builds</code></summary>
-
-<br/>
-
-| Sector | Project | Stack | Summary | Links |
-| :--- | :--- | :--- | :--- | :--- |
-| `F1 / UI` | **[f1-2026-grid](https://github.com/Dhruv-coder-128/f1-2026-grid)** | `React 19` `TypeScript` `Tailwind` `Framer Motion` `Supabase` | Interactive Formula 1 2026 hub featuring teams, drivers, standings, and race schedules. | [![Live](https://img.shields.io/badge/Live-Vercel-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://f1-2026-grid-mcs1.vercel.app/) |
-| `AI / LLM` | **[simba-astra](https://github.com/Dhruv-coder-128/simba-astra)** | `WebLLM` `React 19` `TypeScript` `Supabase` `PDF.js` | Client-side local LLM workspace running inference directly in the browser. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/simba-astra) |
-| `AI / Web` | **[Simba_Intel](https://github.com/Dhruv-coder-128/Simba_Intel)** | `Python` `Django` `SQLite` `Bootstrap` | Multi-model virtual AI assistant platform for conversations and workflows. | [![Live](https://img.shields.io/badge/Live-Render-38BDF8?style=flat-square&logo=render&logoColor=0D1117)](https://simba-intel.onrender.com/) |
-| `Security` | **[MyVault](https://github.com/Dhruv-coder-128/MyVault)** | `Next.js 16` `React 19` `Supabase` `Telegram MTProto` | Cloud-backed personal vault built with Next.js App Router and fluid motion UI. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/MyVault) |
-| `Systems` | **[deskos](https://github.com/Dhruv-coder-128/deskos)** | `PC Agent` `Android` `PowerShell` `JavaScript` | Cross-device PC agent and Android companion automation suite. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/deskos) |
-| `Edge` | **[cyber-puzzle-ai](https://github.com/Dhruv-coder-128/cyber-puzzle-ai)** | `Cloudflare Workers` `JavaScript` `HTML/CSS` | AI-powered cyberpunk puzzle app running at the edge via `_worker.js`. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/cyber-puzzle-ai) |
-| `Cross-App` | **[attendence-management-system](https://github.com/Dhruv-coder-128/attendence-management-system)** | `React` `Supabase` `Capacitor` `Tauri` | Multi-platform attendance system targeting Web, Android, and Tauri Desktop. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/attendence-management-system) |
-| `Full-Stack` | **[gujarat-stay-finder](https://github.com/Dhruv-coder-128/gujarat-stay-finder)** | `Next.js 15` `React 19` `TypeScript` `Tailwind` | Regional stay discovery platform built with Next.js and TypeScript. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/gujarat-stay-finder) |
-| `Backend` | **[cars_24X7](https://github.com/Dhruv-coder-128/cars_24X7)** | `Java` `JSP` `JDBC` `MySQL` `Bootstrap` | Vehicle rental & booking platform with MySQL persistence and servlet backend. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/cars_24X7) |
-| `Desktop` | **[Python-Browser](https://github.com/Dhruv-coder-128/Python-Browser)** | `Python` `Desktop GUI` | Lightweight custom desktop web browser built in Python. | [![Code](https://img.shields.io/badge/Repo-GitHub-161B22?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Dhruv-coder-128/Python-Browser) |
-
-</details>
-
-<details>
-<summary><code>dhruv@telemetry:~$ neofetch --tech-stack</code></summary>
-
-<br/>
-
-**Frontend & UI**
-<p>
-  <img src="https://img.shields.io/badge/React_19-161B22?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js_16-161B22?style=for-the-badge&logo=nextdotjs&logoColor=F0F6FC" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F0F6FC" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Framer_Motion-161B22?style=for-the-badge&logo=framer&logoColor=E11D48" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=38BDF8" alt="Vite" />
-</p>
-
-**Backend & Databases**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Django-161B22?style=for-the-badge&logo=django&logoColor=F0F6FC" alt="Django" />
-  <img src="https://img.shields.io/badge/Java_%2F_JSP-161B22?style=for-the-badge&logo=openjdk&logoColor=E11D48" alt="Java" />
-  <img src="https://img.shields.io/badge/Supabase-161B22?style=for-the-badge&logo=supabase&logoColor=38BDF8" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=F0F6FC" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
-</p>
-
-**Edge, Desktop & AI**
-<p>
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-161B22?style=for-the-badge&logo=cloudflareworkers&logoColor=E11D48" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=F0F6FC" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Tauri-161B22?style=for-the-badge&logo=tauri&logoColor=38BDF8" alt="Tauri" />
-  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=E11D48" alt="Git" />
-  <img src="https://img.shields.io/badge/WebLLM_%2F_AI-161B22?style=for-the-badge&logo=openai&logoColor=38BDF8" alt="AI" />
-</p>
-
-</details>
-
-<details>
-<summary><code>dhruv@telemetry:~$ ./verify_credentials.sh</code></summary>
-
-```text
-[PASS] Dec 2024 :: University Rank #1 / 450+ Students — Noble University (Sem 1 GPA: 8.50/10.0)
-[PASS] 2024–27  :: Bachelor of Computer Applications (BCA) — Current CGPA: 8.27 / 10.0
-[PASS] May 2025 :: IBM SkillBuild — AI Fundamentals Certification
-[PASS] Jun 2025 :: IBM SkillBuild — Basics of Web Development Certification
-```
-
-</details>
-
-<details>
-<summary><code>dhruv@telemetry:~$ ping dhruv --contact</code></summary>
-
-<br/>
-
-- **Email**: [`dushah2007@gmail.com`](mailto:dushah2007@gmail.com)
-- **LinkedIn**: [`linkedin.com/in/shah-dhruv-38337736a`](https://www.linkedin.com/in/shah-dhruv-38337736a/)
-- **Resume Repository**: [`Dhruv-coder-128/Shah-Dhruv-Resume`](https://github.com/Dhruv-coder-128/Shah-Dhruv-Resume)
-
-</details>
-
-<br/>
-
-<img src="./assets/track-divider.svg" alt="Divider" width="100%" />
-
-### `>_ live_telemetry`
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dhruv-coder-128&theme=github_dark" alt="Dhruv Profile Telemetry Graph" width="98%" />
-
-<br/><br/>
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dhruv-coder-128&theme=github_dark" alt="GitHub Stats" height="175" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dhruv-coder-128&theme=github_dark" alt="Repos Per Language" height="175" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Dhruv-coder-128&theme=github_dark&utcOffset=5.5" alt="Productive Time IST" height="175" />
-</p>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Dhruv-coder-128&background=0D1117&border=21262D&stroke=21262D&ring=38BDF8&fire=E11D48&currStreakNum=F0F6FC&sideNums=38BDF8&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak Stats" />
-
-<!-- OPTIONAL CONTRIBUTION SNAKE: Run .github/workflows/snake.yml once in Actions, then uncomment the line below -->
-<!-- <br/><br/><img src="https://raw.githubusercontent.com/Dhruv-coder-128/Dhruv-coder-128/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" /> -->
-
-</div>
-
-<br/>
-
-<img src="./assets/footer-cyber.svg" alt="Telemetry Footer" width="100%" />
+<sub>This page has a night and a morning. Switch your GitHub theme between dark and light and the sun comes up behind Girnar. The sky is drawn by <a href="./scripts/sky.py">a small Python script</a> from my real repo data, last run on 29 December 2026.</sub>
