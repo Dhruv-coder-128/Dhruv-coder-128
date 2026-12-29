@@ -4,11 +4,12 @@
 
 Reads the repo list from the GitHub API and rewrites every SVG in assets/.
 Standard library only. Lettering is stored as outlines in lettering.json, so
-no fonts are needed.
+no fonts are needed. .github/workflows/sky.yml runs this every day.
 """
 import datetime as dt
 import json
 import math
+import os
 import random
 import urllib.request
 from pathlib import Path
@@ -40,11 +41,13 @@ DAWN = {
 
 
 def fetch_repos():
-    req = urllib.request.Request(
-        f"https://api.github.com/users/{USER}/repos?per_page=100",
-        headers={"User-Agent": "profile-sky", "Accept": "application/vnd.github+json"})
+    headers = {"User-Agent": "profile-sky", "Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    req = urllib.request.Request(f"https://api.github.com/users/{USER}/repos?per_page=100", headers=headers)
     with urllib.request.urlopen(req, timeout=30) as res:
-        repos = [r for r in json.load(res) if not r["fork"]]
+        # This repo is left out: the daily redraw pushes to it, so its own arc would never stop growing.
+        repos = [r for r in json.load(res) if not r["fork"] and r["name"] != USER]
     day = lambda s: dt.date.fromisoformat(s[:10])
     for r in repos:
         r["days"] = max(0, (day(r["pushed_at"]) - day(r["created_at"])).days)

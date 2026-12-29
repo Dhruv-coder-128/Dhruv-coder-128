@@ -40,4 +40,4 @@ F1 2026 Grid is [live here](https://f1-2026-grid-mcs1.vercel.app/). Fainter star
 - Ranked 1st of 450+ students at Noble University in semester 1 (8.50 GPA). My CGPA is now 8.27.
 - IBM SkillBuild certificates in AI Fundamentals and Basics of Web Development, 2025.
 
-<sub>This page has a night and a morning. Switch your GitHub theme between dark and light and the sun comes up behind Girnar. The sky is drawn by <a href="./scripts/sky.py">a small Python script</a> from my real repo data, last run on 29 December 2026.</sub>
+<sub>This page has a night and a morning. Switch your GitHub theme between dark and light and the sun comes up behind Girnar. The sky is drawn by <a href="./scripts/sky.py">a small Python script</a> from my real repo data, and redrawn every day.</sub>
