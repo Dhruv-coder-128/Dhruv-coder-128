@@ -15,7 +15,7 @@ Each car is one of my public repos. Whichever I pushed to last is leading, so wr
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/track-dark.svg"><img src="./assets/track-light.svg" width="508" alt="19 repos racing around a circuit"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/order-dark.svg"><img src="./assets/order-light.svg" width="308" alt="Race order: MyVault, Video Studio, SMS, Sports Pool, Stay Finder, DeskOS, Simba Intel, Fitly, Simba Astra, Vimal Agency, Cyber Puzzle, Flowers, AuraSync AI, NeetCode, Cars 24x7, Portfolio, Python Browser, F1 2026 Grid, SyncBoard"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/order-dark.svg"><img src="./assets/order-light.svg" width="308" alt="Race order: Video Studio, MyVault, SMS, Sports Pool, Stay Finder, DeskOS, Simba Intel, Fitly, Simba Astra, Vimal Agency, Cyber Puzzle, Flowers, AuraSync AI, NeetCode, Cars 24x7, Portfolio, Python Browser, F1 2026 Grid, SyncBoard"></picture>
 </p>
 
 Paint colour is the language:
