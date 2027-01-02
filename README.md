@@ -14,8 +14,8 @@ I'm a BCA student building web apps, AI tools and the odd thing that controls my
 Each car is one of my public repos. Whichever I pushed to last is leading, so writing code is how a car overtakes. New repos join the grid by themselves within a few hours.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/track-dark.svg"><img src="./assets/track-light.svg" width="508" alt="19 repos racing around a circuit"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/order-dark.svg"><img src="./assets/order-light.svg" width="308" alt="Race order: Video Studio, MyVault, SMS, Sports Pool, Stay Finder, DeskOS, Simba Intel, Fitly, Simba Astra, Vimal Agency, Cyber Puzzle, Flowers, AuraSync AI, NeetCode, Cars 24x7, Portfolio, Python Browser, F1 2026 Grid, SyncBoard"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/track-dark.svg"><img src="./assets/track-light.svg" width="508" alt="20 repos racing around a circuit"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/order-dark.svg"><img src="./assets/order-light.svg" width="308" alt="Race order: find phone, Video Studio, MyVault, SMS, Sports Pool, Stay Finder, DeskOS, Simba Intel, Fitly, Simba Astra, Vimal Agency, Cyber Puzzle, Flowers, AuraSync AI, NeetCode, Cars 24x7, Portfolio, Python Browser, F1 2026 Grid, SyncBoard"></picture>
 </p>
 
 Paint colour is the language:
@@ -27,9 +27,9 @@ Paint colour is the language:
 ## Just joined the grid
 
 <p align="center">
+<a href="https://github.com/Dhruv-coder-128/find-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-find-phone-dark.svg"><img src="./assets/car-find-phone-light.svg" width="270" alt="find phone: Android mate Apple &quot;Find My&quot; jevi system."></picture></a>
 <a href="https://github.com/Dhruv-coder-128/automation-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-automation-ai-dark.svg"><img src="./assets/car-automation-ai-light.svg" width="270" alt="Video Studio: Give it a topic and it makes the whole narrated video by itself."></picture></a>
 <a href="https://github.com/Dhruv-coder-128/sports-pool"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-sports-pool-dark.svg"><img src="./assets/car-sports-pool-light.svg" width="270" alt="Sports Pool: Live brackets for a sports day, on every phone in the crowd."></picture></a>
-<a href="https://github.com/Dhruv-coder-128/gujarat-stay-finder"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-gujarat-stay-finder-dark.svg"><img src="./assets/car-gujarat-stay-finder-light.svg" width="270" alt="Stay Finder: Havelis, safari lodges and desert tents, from Gir to the Rann."></picture></a>
 </p>
 
 ## Race winners
@@ -44,10 +44,11 @@ Paint colour is the language:
 </p>
 
 <details>
-<summary><b>Open the garage: 10 more cars</b></summary>
+<summary><b>Open the garage: 11 more cars</b></summary>
 <br>
 
 <p align="center">
+<a href="https://github.com/Dhruv-coder-128/gujarat-stay-finder"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-gujarat-stay-finder-dark.svg"><img src="./assets/car-gujarat-stay-finder-light.svg" width="270" alt="Stay Finder: Havelis, safari lodges and desert tents, from Gir to the Rann."></picture></a>
 <a href="https://github.com/Dhruv-coder-128/Simba_Intel"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-simba_intel-dark.svg"><img src="./assets/car-simba_intel-light.svg" width="270" alt="Simba Intel: A chat assistant with swappable AI models, file reading and images."></picture></a>
 <a href="https://github.com/Dhruv-coder-128/fitly"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-fitly-dark.svg"><img src="./assets/car-fitly-light.svg" width="270" alt="Fitly: Workout and fitness tracking with an AI coach."></picture></a>
 <a href="https://github.com/Dhruv-coder-128/vimal_agency"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/car-vimal_agency-dark.svg"><img src="./assets/car-vimal_agency-light.svg" width="270" alt="Vimal Agency: A Java and JSP online store backed by PostgreSQL."></picture></a>
